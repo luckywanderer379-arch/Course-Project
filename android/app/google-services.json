@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "970971258753-bkmohkvcn0bg35v45jr8el0ndt6olklc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.study_task_cloud",
+            "certificate_hash": "3f9887805b68e6e40d1018a466fa3becf87c633c"
+          }
+        },
+        {
           "client_id": "970971258753-c33oi0joh1a0lr578ccjfetirfu6simf.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -29,6 +37,13 @@
             {
               "client_id": "970971258753-c33oi0joh1a0lr578ccjfetirfu6simf.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "970971258753-equh5il4ti3456mhhj0dkn51mjq8r7pp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.studyTaskCloud"
+              }
             }
           ]
         }
