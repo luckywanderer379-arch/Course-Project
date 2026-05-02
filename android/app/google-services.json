@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "970971258753",
+    "project_id": "studytask-cloud",
+    "storage_bucket": "studytask-cloud.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970971258753:android:709aa5ceecba020ec45280",
+        "android_client_info": {
+          "package_name": "com.example.study_task_cloud"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "970971258753-c33oi0joh1a0lr578ccjfetirfu6simf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDV4iTdFvICKK4OOZ-DgGG9vCr-gvXfXLI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "970971258753-c33oi0joh1a0lr578ccjfetirfu6simf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
